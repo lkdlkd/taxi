@@ -1,0 +1,15 @@
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://taxibinhminhgiare.com/sitemap.xml
+
+# Disallow admin areas (if any)
+Disallow: /admin/
+Disallow: /private/
+
+# Allow all image files
+Allow: /img/
+
+# Crawl-delay for bots
+Crawl-delay: 1
