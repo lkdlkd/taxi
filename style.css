@@ -1927,4 +1927,77 @@ img {
     }
 }
 
+/* ===== PHONE NUMBER HIGHLIGHT STYLES ===== */
+/* Make primary phone number (0939.493.380) stand out */
+.btn-success.pulse-button,
+a[href="tel:0939493380"].btn-success {
+    position: relative;
+    font-size: 1.1rem;
+    font-weight: 700;
+    background: linear-gradient(135deg, var(--secondary-color), #20c997);
+    animation: pulse 2s infinite;
+}
+
+.btn-success.pulse-button::after,
+a[href="tel:0939493380"].btn-success::after {
+    content: '';
+    position: absolute;
+    top: -3px;
+    left: -3px;
+    right: -3px;
+    bottom: -3px;
+    background: linear-gradient(45deg, transparent, rgba(40,167,69,0.3), transparent);
+    border-radius: 50px;
+    z-index: -1;
+    animation: glow 2s ease-in-out infinite;
+}
+
+@keyframes glow {
+    0%, 100% {
+        opacity: 0.5;
+        transform: scale(0.95);
+    }
+    50% {
+        opacity: 1;
+        transform: scale(1.05);
+    }
+}
+
+/* Primary phone text emphasis */
+/* .text-success.fw-bold,
+a[href="tel:0939493380"] {
+    color: #28a745 !important;
+    font-weight: 700 !important;
+} */
+
+/* Hero section phone number prominence */
+.hero-content h1 .text-success {
+    text-shadow: 0 0 20px rgba(40,167,69,0.5), 2px 2px 8px rgba(0,0,0,0.5);
+    animation: phoneGlow 3s ease-in-out infinite;
+}
+
+@keyframes phoneGlow {
+    0%, 100% {
+        text-shadow: 0 0 20px rgba(40,167,69,0.5), 2px 2px 8px rgba(0,0,0,0.5);
+    }
+    50% {
+        text-shadow: 0 0 30px rgba(40,167,69,0.8), 2px 2px 8px rgba(0,0,0,0.5);
+    }
+}
+
+/* Secondary phone number styling */
+a[href="tel:0772888423"] {
+    opacity: 0.95;
+}
+
+/* Contact info box emphasis */
+.contact-info p:has(a[href="tel:0939493380"]) {
+    background: linear-gradient(135deg, rgba(40,167,69,0.1), transparent);
+    padding: 0.5rem;
+    border-radius: 8px;
+    margin-left: -0.5rem;
+    margin-right: -0.5rem;
+}
+
 /* ===== END OF STYLESHEET ===== */
+
